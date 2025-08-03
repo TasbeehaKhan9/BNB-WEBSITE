@@ -1,0 +1,623 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+}
+
+/* _______navbardesign____________________ */
+
+
+.black-div {
+  background-color: black;
+  color: white;
+  height: 35px;
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+
+}
+
+
+.whatsapp-image {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  position: fixed;
+  padding-right: 20px;
+  z-index: 99;
+}
+
+.fa-brands:hover {
+  color: #EC0101;
+  cursor: pointer;
+}
+
+
+.fa-solid:hover {
+  color: #EC0101;
+  cursor: pointer;
+
+}
+
+
+.fa-regular:hover {
+  color: #EC0101;
+  cursor: pointer;
+}
+
+
+.listing:hover {
+  color: #EC0101;
+  cursor: pointer
+}
+
+
+.nav-container {
+  background-color: white;
+  position: sticky;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+
+  box-shadow: 2px 2px 2px rgba(124, 124, 124, 0.2);
+  padding: 10px;
+
+}
+
+.second-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.second-div i,
+.third-div i {
+  margin: 5px;
+  font-size: 18px;
+}
+
+.iamge1 {
+  max-width: 150px;
+  height: auto;
+}
+
+
+.right-icons {
+  display: flex;
+  align-items: center;
+}
+
+
+.list-part1 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.listing {
+  margin: 10px;
+  list-style-type: none;
+  font-size: 14px;
+}
+
+
+
+
+/* _____________________________________________headersectiondesign____________________________________________ */
+
+
+
+.header-image {
+  width: 100%;
+  height: auto;
+
+  max-width: 100%;
+}
+
+.new-heading {
+  text-align: center;
+  font-weight: 7500;
+  padding-top: 20px;
+}
+
+
+.main-carts {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.rupees-block {
+  display: flex;
+
+}
+
+.rscut-para {
+  text-decoration: line-through;
+
+}
+
+.simplerupees {
+  color: #EC0101;
+
+}
+
+/* _____________________________________________headersectioncompleted_____________________________________________ */
+
+
+
+/* _______________________________________________Cart-section-design______________________________________________________________  */
+
+.second-heading {
+  text-align: center;
+  font-weight: 7500;
+  padding-top: 85px;
+}
+
+
+.section-container {
+  /* background-color: #EC0101; */
+  height: auto;
+  /* width: 600px; */
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 90px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+
+}
+
+/* _______________________________________________Cart-section-completed______________________________________________________________  */
+
+
+/*  _______________________________________________________________best-selling-section-design_________________________________________________________ */
+
+.third-heading {
+  padding-left: 250px;
+  padding-top: 70px;
+
+}
+
+.selling-container {
+  /* background-color: #EC0101; */
+  height: 700px;
+  margin-left: 250px;
+  margin-right: 250px;
+  margin-top: 60px;
+
+
+}
+
+.view-btn {
+  background-color: #222222;
+  color: white;
+  height: 40px;
+  width: 100%;
+  max-width: 150px;
+  border: none;
+  cursor: pointer;
+  margin-left: 79%;
+
+}
+
+.fa-arrow-right {
+  color: rgb(255, 255, 255);
+  padding-right: 0px;
+  border: none;
+  font-weight: bolder;
+}
+
+
+.view-btn:hover {
+  background-color: #EC0101;
+  border: none;
+  font-weight: bolder;
+}
+
+
+p:hover {
+  color: #EC0101;
+  cursor: pointer;
+}
+
+/*  _______________________________________________________________best-selling-section-completed_________________________________________________________  */
+
+
+/* __________________________________________________________________videos-section_________________________________________________________________  */
+
+.video-heading {
+  text-align: center;
+  font-weight: 7500;
+  padding-top: 50px;
+}
+
+
+.video-box video {
+
+  padding-top: 40px;
+  height: 600px;
+
+  border-radius: 20px 20px 20px;
+
+
+  padding: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  ;
+
+}
+
+/* __________________________________________________________________videos-section-completed_________________________________________________________________ */
+
+
+
+/* __________________________________________________________________________________faqs-design___________________________________________________________________________________  */
+.faq-box {
+  max-width: 1000px;
+  margin: auto;
+  border-radius: 5px;
+  padding-top: 40px;
+
+}
+
+.faq-item {
+  background: #f5f5f7;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.faq-item input {
+  display: none;
+}
+
+.faq-item label {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #f5f5f7;
+}
+
+.faq-item label::after {
+  content: "+";
+  font-size: 20px;
+  background: #111;
+  color: #fff;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+
+
+/* __________________________________________________________________________________faqs-completed___________________________________________________________________________________  */
+
+
+
+
+/* ________________________________________________________________________________________icons-section____________________________________________________________________________________  */
+
+.icons-section {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.icon-box {
+  max-width: 250px;
+}
+
+.icon-box i {
+  font-size: 24px;
+  color: #EC0101;
+  border: 1px solid orange;
+  border-radius: 50%;
+  padding: 15px;
+  width: 60px;
+  height: 60px;
+  line-height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+}
+
+.icon-box h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.icon-box h6 {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  font-weight: normal;
+}
+
+/* ________________________________________________________________________________________icons-section-completed____________________________________________________________________________________ */
+
+
+/* ________________________________________________________________________________________questions\anwera-section________________________________________________________________________________________________ */
+.answer-section {
+  font-weight: 200;
+  font-size: large;
+  padding-top: 20px;
+}
+
+.question-section {
+  padding-top: 20px;
+}
+
+.image-container {
+  display: flex;
+  flex-wrap: '';
+}
+
+
+.picture {
+  padding-top: 30px;
+
+}
+
+
+.iamge-container {
+  position: relative;
+  right: 01px;
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: start;
+  padding-top: 30px;
+  max-width: 2000px;
+
+
+
+}
+
+/* ________________________________________________________________________________________questions\anwera-section-completed________________________________________________________________________________________________ */
+
+
+
+
+
+/* ____________________________________________________________________________________________________customer-cart-section________________________________________________________________________________________________ */
+
+.cart-heading {
+
+  font-weight: 300;
+  padding-top: 85px;
+  text-decoration: underline;
+
+}
+
+.cart-images-container {
+  height: 270px;
+  /* border: 2px solid blue; */
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+
+}
+
+
+.cart-paragraph {
+  padding-left: 75%;
+  margin-top: 10px;
+  padding-bottom: 50px;
+  font-weight: 500;
+  font-size: 20px;
+  position: relative;
+  bottom: 30px;
+}
+
+.cartimage-1 {
+  background-color: #F8F9FA;
+  height: 250px;
+  width: 400px;
+
+}
+
+.cart-section-image {
+  border: 1px solid rgb(68, 66, 66);
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+.heading-cart {
+  font-size: 17px;
+  font-weight: 100;
+  position: relative;
+  bottom: 60px;
+  left: 100px;
+
+}
+
+.heading-cart:hover {
+  color: #EC0101;
+  cursor: pointer;
+}
+
+
+.icon-star {
+  font-size: smaller;
+}
+
+.snd-review-heading {
+  font-size: larger;
+  font-weight: 400;
+  position: relative;
+  bottom: 40px;
+  left: 20px;
+}
+
+
+.paar-cart {
+  position: relative;
+  bottom: 30px;
+  margin-left: 20px;
+  font-weight: 50px;
+  font-size: 17px;
+
+}
+
+.anker {
+  text-decoration: none;
+  padding-left: 20px;
+}
+
+
+.anker:hover {
+  color: red;
+  cursor: pointer;
+}
+
+
+/* ____________________________________________________________________________________________________customer-cart-section-completed________________________________________________________________________________________________ */
+
+
+
+
+
+
+
+/* _________________________________________________________________________________________________________________Footer__________________________________________________________________________________________________________________ */
+
+
+
+
+.footer-container {
+  background-color: #F6F6F8;
+  height: 620px;
+  margin-top: 90px;
+  width: 146%;
+  position: relative;
+  right: 400px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+
+
+
+}
+
+
+.footer-list {
+  padding-left: 390px;
+  padding-top: 30px;
+  list-style-type: none;
+
+}
+
+.footer-listing {
+  padding-left: 390px;
+  padding-top: 50px;
+  list-style-type: none;
+
+
+}
+
+.fa-location-dot {
+  color: #9F9F9F;
+}
+
+.fa-phone {
+  color: #9F9F9F;
+}
+
+.fa-envelope {
+  color: #9F9F9F;
+}
+
+.icons-name {
+  color: #9F9F9F;
+  padding: 10px;
+}
+
+
+.footer-list-sec {
+  list-style-type: none;
+  padding-left: 390px;
+  padding-top: 30px;
+  font-weight: 900;
+  padding-left: 90px;
+}
+
+.footer-list-row {
+  padding-left: 90px;
+  list-style-type: none;
+  padding-top: 30px;
+}
+
+
+.placeholder-icons {
+  margin-left: 90PX;
+  margin-top: 30PX;
+  height: 30PX;
+  padding-left: 10PX;
+  border-color: rgb(200, 197, 197);
+  border-radius: 10px;
+  width: 220px;
+
+}
+
+.SUBS {
+  height: 30PX;
+  width: 120PX;
+  position: relative;
+  left: 290px;
+  bottom: 30px;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: #222222;
+  color: white;
+}
+
+.SUBS:hover {
+  background-color: #EC0101;
+  cursor: pointer;
+  border: none;
+
+}
+
+.image-footer {
+  margin-top: 220px;
+  position: relative;
+  right: 390px;
+
+}
+
+
+
+
+
+.image-credit {
+
+  height: 30px;
+  position: relative;
+  top: 90%;
+  right: 690px;
+}
+
+/* <!-- _________________________________________________________________________________________________________________Footer-completed-completed__________________________________________________________________________________________________________________ --> */
